@@ -1,4 +1,5 @@
 Library Management System
+This is a simple structure of the library management system.
 
 A simple Python CLI I built to manage library books, members, and borrowing — no database needed, just JSON storage.
 
